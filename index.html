@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Americas leader cards for Sol Invicta RP, dated 1 January 2027.">
+  <meta name="description" content="Fictional world leader portraits for Sol Invicta RP, dated 1 January 2027.">
   <title>Sol Invicta RP — World Leaders, 1 January 2027 | Americas</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -11,15 +11,12 @@
   <header class="masthead">
     <div class="masthead-inner">
       <h1>Sol Invicta RP — World Leaders, <time datetime="2027-01-01">1 January 2027</time></h1>
-      <nav aria-label="Regions">
-        <a href="#north-america">North America</a>
-        <a href="#latin-america-caribbean">Latin America &amp; Caribbean</a>
-      </nav>
+      <nav class="region-nav" aria-label="World regions"><a href="index.html" data-region-nav="americas" aria-current="page">Americas</a><a href="regions/europe.html" data-region-nav="europe">Europe</a><a href="regions/russia-caucasus-central-asia.html" data-region-nav="russia-caucasus-central-asia">Russia, Caucasus &amp; Central Asia</a><a href="regions/south-and-east-asia.html" data-region-nav="south-and-east-asia">South &amp; East Asia</a></nav>
     </div>
   </header>
-  <main>
-    <h2>Americas</h2>
-    <section id="north-america" aria-labelledby="north-america-title">
+  <main><section class="world-region" id="americas" aria-labelledby="americas-title">
+  <div class="region-heading"><h2 id="americas-title">Americas</h2><nav class="subregion-nav" aria-label="Sections in Americas"><a href="#north-america">North America</a><a href="#latin-america-caribbean">Latin America &amp; Caribbean</a></nav></div>
+  <section id="north-america" aria-labelledby="north-america-title">
       <h3 id="north-america-title">North America</h3>
       <div class="board"><div class="artboard">
   <p class="artboard-label" aria-hidden="true" title="Douglas R. Kittredge — United States">Douglas R. Kittredge — United States</p>
@@ -856,7 +853,7 @@
   </div>
 </div></div>
     </section>
-  </main>
+</section></main>
   <dialog id="leader-viewer" aria-label="Leader portrait">
     <div class="viewer-layout">
       <div class="viewer-toolbar" aria-label="Portrait controls">
