@@ -294,3 +294,14 @@ dialog::backdrop { background: #0d0c0ce0; }
 .world-region + .world-region { margin-top: 0; }
 .world-region[hidden] { display: none; }
 .flag.flag-palette { background: var(--palette); }
+
+@media (min-width: 1121px) {
+  .board.board-nine { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+}
+
+.flag-credit {
+  margin: 1.75rem 0 0;
+  color: #c8c5c1;
+  font-size: .8125rem;
+}
+.flag-credit a { color: inherit; }
